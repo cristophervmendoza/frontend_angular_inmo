@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="frontend_angular_inmo/frontend_angular_inmo.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
