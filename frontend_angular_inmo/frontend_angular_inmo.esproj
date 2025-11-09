@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.3864779">
+﻿<Project Sdk="Microsoft.VisualStudio.JavaScript.Sdk/1.0.3864779">
   <PropertyGroup>
     <StartupCommand>npm start</StartupCommand>
     <JavaScriptTestFramework>Jasmine</JavaScriptTestFramework>
@@ -7,4 +7,22 @@
     <!-- Folder where production build objects will be placed -->
     <BuildOutputFolder>$(MSBuildProjectDirectory)\dist\frontend_angular_inmo\browser\</BuildOutputFolder>
   </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="assets\images\" />
+    <Folder Include="assets\icons\" />
+    <Folder Include="assets\styles\" />
+    <Folder Include="src\app\core\models\" />
+    <Folder Include="src\app\core\interceptors\" />
+    <Folder Include="src\app\features\dashboard-admin\components\" />
+    <Folder Include="src\app\features\dashboard-admin\pages\" />
+    <Folder Include="src\app\features\dashboard-agent\components\" />
+    <Folder Include="src\app\features\dashboard-agent\pages\" />
+    <Folder Include="src\app\features\dashboard-client\components\" />
+    <Folder Include="src\app\features\dashboard-client\pages\" />
+    <Folder Include="src\app\features\public\components\" />
+    <Folder Include="src\app\features\public\pages\" />
+    <Folder Include="src\app\shared\components\" />
+    <Folder Include="src\app\shared\directives\" />
+    <Folder Include="src\app\shared\pipes\" />
+  </ItemGroup>
 </Project>
